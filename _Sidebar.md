@@ -1,4 +1,4 @@
-# [WRChat](https://github.com/WRChat/Woodon/wiki/Home)
+# [🏠 WRChat](https://github.com/WRChat/Woodon/wiki/Home)
 
 - [Getting Started](https://github.com/WRChat/Woodon/wiki/GettingStarted)
 - [How to Use](https://github.com/WRChat/Woodon/wiki/HowToUse)
