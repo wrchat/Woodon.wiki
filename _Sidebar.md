@@ -7,7 +7,7 @@
 - [Documentation](https://github.com/WakVRC/Woodon/wiki/Documentation)
 - [Contributing](https://github.com/WRChat/Woodon/wiki/Contributing)
 
-## Core
+## [Core](https://github.com/WRChat/Woodon/wiki/Core)
 
 - [WBase](https://github.com/WRChat/Woodon/wiki/WBase)
 
@@ -49,7 +49,7 @@
 
 </details>
 
-## Component
+## [Component](https://github.com/WRChat/Woodon/wiki/Component)
 
 <details>
 <summary>Basic</summary>
@@ -155,7 +155,7 @@
 
 </details>
 
-## Content
+## [Content](https://github.com/WRChat/Woodon/wiki/Content)
 
 <details>
 <summary>Content Asset</summary>
@@ -194,7 +194,7 @@
 
 </details>
 
-## Prototyping
+## [Prototyping](https://github.com/WRChat/Woodon/wiki/Prototyping)
 
 <details>
 <summary>Prototyping Assets</summary>
