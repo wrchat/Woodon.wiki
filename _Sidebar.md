@@ -2,8 +2,8 @@
 
 ## [🏠 Home](https://github.com/WRChat/Woodon/wiki/Home)
 
-- [Getting Started](https://github.com/WRChat/Woodon/wiki/Getting-Started)
-- [How to Use](https://github.com/WRChat/WRChat/wiki/How-to-Use)
+- [Getting Started](https://github.com/WRChat/Woodon/wiki/GettingStarted)
+- [How to Use](https://github.com/WRChat/WRChat/wiki/HowToUse)
 - [Documentation](https://github.com/WakVRC/Woodon/wiki/Documentation)
 - [Contributing](https://github.com/WRChat/Woodon/wiki/Contributing)
 
