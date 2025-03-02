@@ -1,11 +1,13 @@
-# WRChat
-
-## [🏠 Home](https://github.com/WRChat/Woodon/wiki/Home)
+# [WRChat](https://github.com/WRChat/Woodon/wiki/Home)
 
 - [Getting Started](https://github.com/WRChat/Woodon/wiki/GettingStarted)
 - [How to Use](https://github.com/WRChat/Woodon/wiki/HowToUse)
 - [Documentation](https://github.com/WakVRC/Woodon/wiki/Documentation)
 - [Contributing](https://github.com/WRChat/Woodon/wiki/Contributing)
+
+## [Useful Information](https://github.com/WRChat/Woodon/wiki/UsefulInformation)
+
+- [Useful Information](https://github.com/WRChat/Woodon/wiki/UsefulInformation)
 
 ## [Core](https://github.com/WRChat/Woodon/wiki/Core)
 
