@@ -7,7 +7,7 @@
 
 ## [Useful Information](https://github.com/WRChat/Woodon/wiki/UsefulInformation)
 
-- [Useful Information](https://github.com/WRChat/Woodon/wiki/UsefulInformation)
+- [[Useful Information|UsefulInformation]]
 
 ## [Core](https://github.com/WRChat/Woodon/wiki/Core)
 
