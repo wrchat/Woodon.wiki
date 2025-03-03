@@ -1,2 +1,2 @@
-- 유니티 에디터의 `Project` 창에서, `Package/MUdons` 폴더를 찾고, `Runtime` 폴더에서 우동/프리팹을 찾아보세요.
-- 유니티 에디터의 `Package Manager` 창에서, `MUdons` 패키지를 찾고, `Samples` 페이지에서 샘플들을 찾아보세요.
+- 유니티 에디터의 `Project` 창에서, `Package/WRChat - Woodon` 폴더를 찾고, `Runtime` 폴더에서 우동/프리팹을 찾아보세요.
+- 유니티 에디터의 `Package Manager` 창에서, `WRChat - Woodon` 패키지를 찾고, `Samples` 페이지에서 샘플들을 찾아보세요.
