@@ -56,7 +56,7 @@ Import를 눌러 샘플을 프로젝트에 임포트합니다.
 
 QuizDatas의 자식 오브젝트로 존재하는 `QuizData [1]`, `QuizData [2]`, `QuizData [3]` 은 각각 문제 1번, 문제 2번, 문제 3번 데이터를 의미합니다.  
 추가로 사용할 문제 수 만큼 `QuizData` 오브젝트를 복제합니다.  
-기존 `VideoData`를 수정해도 됩니다.  
+기존 `QuizData`를 수정해도 됩니다.  
 
 ![image](https://github.com/user-attachments/assets/7c1a7266-29c9-47c1-a750-4ac2326716a8)
 
