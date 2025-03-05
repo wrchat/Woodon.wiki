@@ -45,7 +45,7 @@ Import를 눌러 샘플을 프로젝트에 임포트합니다.
 
 ![image](https://github.com/user-attachments/assets/42b9b143-41f7-4554-83d2-4b165d089b73)
 
-위 UI들에 들어갈 설정할 수 있습니다.  
+위 UI들에 들어갈 이미지를 설정할 수 있습니다.  
 
 ![image](https://github.com/user-attachments/assets/2951ed03-c92a-4e89-83ea-22faffc8087b)
 
