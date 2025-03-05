@@ -1,4 +1,4 @@
-![Banner](/Assets/img/banner.png)
+![banner](https://github.com/user-attachments/assets/ff440230-06bc-46f4-a500-097658ea2c22)
 
 > Woodon 위키에 오신 것을 환영합니다!
 
