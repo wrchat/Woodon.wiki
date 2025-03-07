@@ -67,8 +67,8 @@ QuizDatas의 자식 오브젝트 차례대로 1번 문제, 2번 문제, ... 가 
 ![image](https://github.com/user-attachments/assets/769001dc-17dc-4707-8db4-28dad837997a)
 ![image](https://github.com/user-attachments/assets/a855af3d-59e3-4520-865f-c97342b69283)
 
-Tip. 복제한 `QuizData` 오브젝트들의 이름을 `QuizData [1]`, `QuizData [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면.  
-원하는 만큼 오브젝트를 복제한 이후, `QuizDatas` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요.  
+> [!TIP]
+> 복제한 `QuizData` 오브젝트들의 이름을 `QuizData [1]`, `QuizData [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면. 원하는 만큼 오브젝트를 복제한 이후, `QuizDatas` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요.  
 
 ![image](https://github.com/user-attachments/assets/f5e5f914-881e-42d8-b309-e6b52cbba7ee)
 
@@ -111,9 +111,8 @@ VideoData의 자식 오브젝트 순서는 UI에 영상 재생 버튼들이 배�
 
 ![image](https://github.com/user-attachments/assets/b46e7994-fad4-44a0-9504-76baf5e180a3)
 
-Tip. 만약 개인 서버에 영상을 올리실 계획이시라면.  
-VideoDatas 오브젝트의 `DateWithJRR_EditorTime` 스크립트를 확인해보세요.  
-해당 스크립트는 `VideoData` 오브젝트의 오브젝트 이름을 가져와 분석하고, 이를 바탕으로 `VideoData`의 `Name` 옵션과 `VRC Url` 옵션을 설정하는 기능을 가지고 있습니다.  
+> [!TIP]
+> 만약 개인 서버에 영상을 올리실 계획이시라면, VideoDatas 오브젝트의 `DateWithJRR_EditorTime` 스크립트를 확인해보세요. 해당 스크립트는 `VideoData` 오브젝트의 오브젝트 이름을 가져와 분석하고, 이를 바탕으로 `VideoData`의 `Name` 옵션과 `VRC Url` 옵션을 설정하는 기능을 가지고 있습니다.  
 
 일일이 `Name` 옵션을 설정하고, 영상 링크를 `VRC URL`에 옮겨적어야 하는 수고를 조금이나마 덜어줍니다.  
 
@@ -148,8 +147,8 @@ QuizSeats 자식 오브젝트로 존재하는 `DWJ_Seat [1]`, `DWJ_Seat [2]`, `D
 `DWJ_Seat`는 QuizSeats 오브젝트의 자식 오브젝트로 존재해야 합니다.  
 자리 수는 제한이 없습니다.  
 
-Tip. 복제한 `DWJ_Seat` 오브젝트들의 이름을 `DWJ_Seat [1]`, `DWJ_Seat [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면.  
-원하는 만큼 오브젝트를 복제한 이후, `QuizSeats` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요. 
+> [!TIP]
+> 복제한 `DWJ_Seat` 오브젝트들의 이름을 `DWJ_Seat [1]`, `DWJ_Seat [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면. 원하는 만큼 오브젝트를 복제한 이후, `QuizSeats` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요. 
 
 `DWJ_Seat`를 월드 내 원하는 곳으로 옮기세요.  
 
@@ -160,9 +159,8 @@ Tip. 복제한 `DWJ_Seat` 오브젝트들의 이름을 `DWJ_Seat [1]`, `DWJ_Seat
 
 ![image](https://github.com/user-attachments/assets/8f1f88b2-bbdb-4676-b608-0c78a04b5c15)
 
-Tip. `DWJ_Seat` 오브젝트는 프리팹입니다.  
-만약 모든 `DWJ_Seat`에 대해 수정 사항을 적용하고 싶다면, `DWJ_Seat` 프리팹을 열어 수정해주세요.  
-배치된 모든 `DWJ_Seat`에 반영됩니다.  
+> [!TIP]
+> `DWJ_Seat` 오브젝트는 프리팹입니다. 만약 모든 `DWJ_Seat`에 대해 수정 사항을 적용하고 싶다면, `DWJ_Seat` 프리팹을 열어 수정해주세요. 배치된 모든 `DWJ_Seat`에 반영됩니다.  
 
 ![image](https://github.com/user-attachments/assets/b2188307-168f-4aa6-a685-b207c6eb002b)
 
@@ -174,9 +172,8 @@ Tip. `DWJ_Seat` 오브젝트는 프리팹입니다.
 
 ![image](https://github.com/user-attachments/assets/a5bb3269-5af1-4eb8-ae0b-dce89dfedb27)
 
-주의. `[Button] SelectAnswer [1]`는 누르면 1번 선택지가, `[Button] SelectAnswer [2]`는 누르면 2번 선택지가 선택되도록 설정되어 있습니다.  
-각 버튼 오브젝트에서 `Send Evnet On Interact` 컴포넌트의 `Callbacks` 옵션의 첫 번째 요소를 확인해보세요.  
-'`SelectAnswer` + 선택지 숫자'로 적혀있어야 의도대로 동작합니다.  
+> [!WARNING]
+> `[Button] SelectAnswer [1]`는 누르면 1번 선택지가, `[Button] SelectAnswer [2]`는 누르면 2번 선택지가 선택되도록 설정되어 있습니다. 각 버튼 오브젝트에서 `Send Evnet On Interact` 컴포넌트의 `Callbacks` 옵션의 첫 번째 요소를 확인해보세요. '`SelectAnswer` + 선택지 숫자'로 적혀있어야 의도대로 동작합니다.  
 
 ![image](https://github.com/user-attachments/assets/b4eaee15-b434-4a8d-8fe2-a3e68d7c3532)
 
@@ -215,23 +212,14 @@ VirtualCameras 자식 오브젝트로 존재하는 `[WCameraData] [1]`, `[WCamer
 
 ![image](https://github.com/user-attachments/assets/fd5d5132-7d84-4fa3-819e-1415e6396b65)
 
-Tip. 복제한 `[WCameraData]` 오브젝트들의 이름을 `[WCameraData] [1]`, `[WCameraData] [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면.  
-원하는 만큼 오브젝트를 복제한 이후, `VirtualCameras` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요.  
+> [!TIP]
+> 복제한 `[WCameraData]` 오브젝트들의 이름을 `[WCameraData] [1]`, `[WCameraData] [2]`, ... 같은 네이밍 규칙으로 적용하고 싶다면.  
+> 원하는 만큼 오브젝트를 복제한 이후, `VirtualCameras` 컴포넌트 중 `Game Object Name Changer`를 우클릭, 나타나는 메뉴 중 맨 아래 `ChangeChildsName`을 눌러보세요.  
 
 각 `[WCameraData]`를 월드 내 원하는 곳으로 옮기세요.  
 
-Tip. 현재 Scene View의 시점을 `[WCameraData]` 카메라로 비추고 싶을 때.  
-
-1. `[WCameraData]` 오브젝트를 Hierachy에서 선택하고
-2. 원하는 시점을 바라보고
-3. `Ctrl + Shift + F`를 누르면
-
-`[WCameraData]` 오브젝트가 Scene View 시점과 비슷해집니다.  
-
-물론 `[WCameraData]`의 `CinemachineVirtualCamera` 컴포넌트의 `Lens`.`Vertical FOV` 값에 따라서 조금씩 차이가 있을 수 있습니다.  
-
-또한 Unity Editor에서 보이는 카메라 화면은 VRChat 인 게임에서 달라보이기도 합니다.  
-프로젝트가 어느정도 준비 됐다면, 빌드 테스트를 통해 카메라가 어떤지 확인해보세요.  
+> [!TIP]
+> 현재 Scene View의 시점을 `[WCameraData]` 카메라로 비추고 싶다면 참고하세요. 특정 오브젝트를 Hierachy에서 선택한 후, Scene View에서 원하는 시점을 바라보고 `Ctrl + Shift + F`를 누르면 해당 오브젝트가 Scene View 시점으로 회전합니다. 물론 `[WCameraData]`의 `CinemachineVirtualCamera` 컴포넌트의 `Lens`.`Vertical FOV` 값에 따라서 조금씩 차이가 있을 수 있습니다. 또한 Unity Editor에서 보이는 카메라 화면은 VRChat 인 게임에서 달라보이기도 합니다. 프로젝트가 어느정도 준비 됐다면, 빌드 테스트를 통해 카메라가 어떤지 확인해보세요.
 
 #### 텔레포트 설정
 
