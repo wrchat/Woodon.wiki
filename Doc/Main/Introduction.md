@@ -6,28 +6,38 @@
 
 ## Core
 
-본 라이브러리에서 사용하는 최상위 루트 클래스, Util 클래스 모음
+`Woodon`의 기반이 되는 U# Script 및 Prefab 입니다.  
+동기화 되는 변수 `CustomValue`, 옵저버 패턴을 통해 이벤트를 처리하는 `WEventPublisher` 가 중심이 됩니다.  
 
-- `WBase`: 최상위 루트 클래스 (직접 상속받아 사용)
-- `CustomValue`:
-- `WEventPublisher`: 이벤트 발생 시, 다른 오브젝트에게 이벤트 전달
+### [[WBase|WBase]]
 
-### WBase
+최상위 루트 클래스.  
+`Woodon`의 모든 U# Script는 `WBase`를 상속받아 사용합니다.  
 
-### CustomValue
+### [[CustomValue|CustomValue]]
 
-#### WBool
+단순히 동기화 되는 변수를 U# Script로 만든 것입니다.  
 
-동기화되는 Bool 변수의 값 변화에 따른 Event 호출.  
-`WEventPublisher`와 함께 활용
+`bool`, `int`, `playerID (int)`, `string` 등의 Type이 구현돼 있습니다.  
+각 구현에는 해당 Type에 맞는 부가적인 기능과 옵션이 포함됩니다.  
 
-#### WValue
+모든 `CustomValue`는 `WEventPublisher`를 상속받습니다.  
+`CustomValue`의 값이 바뀔 때, 값 변경 Event가 발생합니다.  
 
-단순히, 동기화되는 숫자 값 (자잘한 기능들과 함께)  
+#### [[WInt|WInt]]
 
-### [WPlayer](https://cafe.naver.com/steamindiegame/8864741)
+#### [[WString|WString]]
 
-특정 플레이어의 `PlayerID`를 UI를 통해 특정하여 동기화
+#### [[WBool|WBool]]
+
+#### [[WPlayer|WPlayer]]
+
+[WPlayer](https://cafe.naver.com/steamindiegame/8864741)  
+특정 플레이어의 `PlayerID`를 UI를 통해 특정하여 동기화  
+
+#### [[WColor|WColor]]
+
+#### [[CustomValue Extension|CustomValueExtension]]
 
 ### Event
 
