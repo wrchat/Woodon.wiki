@@ -1,8 +1,7 @@
 # [[🏠 WRChat|Home]]
 
-- [[Getting Started|GettingStarted]]
 - [[How to Use|HowToUse]]
-- [[Documentation|Documentation]]
+- [[Introduction|Introduction]]
 - [[Contributing|Contributing]]
 
 ## [[Useful Information|UsefulInformation]]
